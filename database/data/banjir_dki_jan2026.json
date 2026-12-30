@@ -1,0 +1,648 @@
+[
+  {
+    "kode": "A1",
+    "nama": "Cengkareng Barat",
+    "kecamatan": "Cengkareng",
+    "kota_kabupaten": "Jakarta Barat",
+    "jumlah_pengungsi": 22,
+    "jumlah_posko": 1,
+    "tma_maks_cm": 60,
+    "rw_terdampak": 1,
+    "total_rw": 18,
+    "jarak_km": 41.81,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 30 s.d 60 cm | KK 9",
+    "nilai": {
+      "C1": 5.0,
+      "C2": 26.2,
+      "C3": 8.52,
+      "C4": 90.0
+    }
+  },
+  {
+    "kode": "A2",
+    "nama": "Duri Kosambi",
+    "kecamatan": "Cengkareng",
+    "kota_kabupaten": "Jakarta Barat",
+    "jumlah_pengungsi": 273,
+    "jumlah_posko": 2,
+    "tma_maks_cm": 120,
+    "rw_terdampak": 4,
+    "total_rw": 15,
+    "jarak_km": 40.06,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 20 s.d 120 cm | KK 69",
+    "nilai": {
+      "C1": 66.0,
+      "C2": 58.7,
+      "C3": 1.37,
+      "C4": 86.0
+    }
+  },
+  {
+    "kode": "A3",
+    "nama": "Kedaung Kali Angke",
+    "kecamatan": "Cengkareng",
+    "kota_kabupaten": "Jakarta Barat",
+    "jumlah_pengungsi": 167,
+    "jumlah_posko": 5,
+    "tma_maks_cm": 80,
+    "rw_terdampak": 3,
+    "total_rw": 10,
+    "jarak_km": 40.07,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 20 s.d 80 cm | KK 44",
+    "nilai": {
+      "C1": 38.0,
+      "C2": 44.0,
+      "C3": 5.61,
+      "C4": 86.0
+    }
+  },
+  {
+    "kode": "A4",
+    "nama": "Rawa Buaya",
+    "kecamatan": "Cengkareng",
+    "kota_kabupaten": "Jakarta Barat",
+    "jumlah_pengungsi": 210,
+    "jumlah_posko": 3,
+    "tma_maks_cm": 150,
+    "rw_terdampak": 6,
+    "total_rw": 13,
+    "jarak_km": 39.05,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 10 s.d 150 cm | KK 62",
+    "nilai": {
+      "C1": 50.0,
+      "C2": 78.5,
+      "C3": 2.68,
+      "C4": 84.0
+    }
+  },
+  {
+    "kode": "A5",
+    "nama": "Jelambar",
+    "kecamatan": "Grogol Petamburan",
+    "kota_kabupaten": "Jakarta Barat",
+    "jumlah_pengungsi": 77,
+    "jumlah_posko": 2,
+    "tma_maks_cm": 25,
+    "rw_terdampak": 2,
+    "total_rw": 11,
+    "jarak_km": 33.02,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 20 s.d 25 cm | KK 20",
+    "nilai": {
+      "C1": 20.0,
+      "C2": 17.3,
+      "C3": 4.87,
+      "C4": 71.0
+    }
+  },
+  {
+    "kode": "A6",
+    "nama": "Kamal",
+    "kecamatan": "Kalideres",
+    "kota_kabupaten": "Jakarta Barat",
+    "jumlah_pengungsi": 722,
+    "jumlah_posko": 2,
+    "tma_maks_cm": 60,
+    "rw_terdampak": 1,
+    "total_rw": 10,
+    "jarak_km": 49.52,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 25 s.d 60 cm | KK 505",
+    "nilai": {
+      "C1": 166.0,
+      "C2": 28.0,
+      "C3": 0.52,
+      "C4": 106.0
+    }
+  },
+  {
+    "kode": "A7",
+    "nama": "Tegal Alur",
+    "kecamatan": "Kalideres",
+    "kota_kabupaten": "Jakarta Barat",
+    "jumlah_pengungsi": 388,
+    "jumlah_posko": 4,
+    "tma_maks_cm": 80,
+    "rw_terdampak": 4,
+    "total_rw": 16,
+    "jarak_km": 44.04,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 25 s.d 80 cm | KK 106",
+    "nilai": {
+      "C1": 90.0,
+      "C2": 42.0,
+      "C3": 1.93,
+      "C4": 94.0
+    }
+  },
+  {
+    "kode": "A8",
+    "nama": "Kedoya Selatan",
+    "kecamatan": "Kebon Jeruk",
+    "kota_kabupaten": "Jakarta Barat",
+    "jumlah_pengungsi": 139,
+    "jumlah_posko": 3,
+    "tma_maks_cm": 80,
+    "rw_terdampak": 1,
+    "total_rw": 5,
+    "jarak_km": 34.56,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 20 s.d 80 cm | KK 42",
+    "nilai": {
+      "C1": 36.0,
+      "C2": 40.0,
+      "C3": 4.05,
+      "C4": 74.0
+    }
+  },
+  {
+    "kode": "A9",
+    "nama": "Kembangan Selatan",
+    "kecamatan": "Kembangan",
+    "kota_kabupaten": "Jakarta Barat",
+    "jumlah_pengungsi": 60,
+    "jumlah_posko": 1,
+    "tma_maks_cm": 100,
+    "rw_terdampak": 4,
+    "total_rw": 9,
+    "jarak_km": 36.85,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 20 s.d 100 cm | KK 15",
+    "nilai": {
+      "C1": 16.0,
+      "C2": 57.8,
+      "C3": 3.12,
+      "C4": 79.0
+    }
+  },
+  {
+    "kode": "A10",
+    "nama": "Kembangan Utara",
+    "kecamatan": "Kembangan",
+    "kota_kabupaten": "Jakarta Barat",
+    "jumlah_pengungsi": 144,
+    "jumlah_posko": 2,
+    "tma_maks_cm": 70,
+    "rw_terdampak": 3,
+    "total_rw": 11,
+    "jarak_km": 37.67,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 20 s.d 70 cm | KK 38",
+    "nilai": {
+      "C1": 34.0,
+      "C2": 38.9,
+      "C3": 2.6,
+      "C4": 81.0
+    }
+  },
+  {
+    "kode": "A11",
+    "nama": "Meruya Selatan",
+    "kecamatan": "Kembangan",
+    "kota_kabupaten": "Jakarta Barat",
+    "jumlah_pengungsi": 57,
+    "jumlah_posko": 1,
+    "tma_maks_cm": 60,
+    "rw_terdampak": 1,
+    "total_rw": 11,
+    "jarak_km": 30.27,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 50 s.d 60 cm | KK 16",
+    "nilai": {
+      "C1": 14.0,
+      "C2": 27.6,
+      "C3": 3.29,
+      "C4": 65.0
+    }
+  },
+  {
+    "kode": "A12",
+    "nama": "Kota Bambu Selatan",
+    "kecamatan": "Pal Merah",
+    "kota_kabupaten": "Jakarta Barat",
+    "jumlah_pengungsi": 65,
+    "jumlah_posko": 1,
+    "tma_maks_cm": 50,
+    "rw_terdampak": 1,
+    "total_rw": 9,
+    "jarak_km": 30.81,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 50 cm | KK 20",
+    "nilai": {
+      "C1": 16.0,
+      "C2": 24.4,
+      "C3": 2.88,
+      "C4": 66.0
+    }
+  },
+  {
+    "kode": "A13",
+    "nama": "Karet Tengsin",
+    "kecamatan": "Tanah Abang",
+    "kota_kabupaten": "Jakarta Pusat",
+    "jumlah_pengungsi": 275,
+    "jumlah_posko": 7,
+    "tma_maks_cm": 70,
+    "rw_terdampak": 7,
+    "total_rw": 8,
+    "jarak_km": 26.11,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 30 s.d 70 cm | KK 71",
+    "nilai": {
+      "C1": 66.0,
+      "C2": 63.0,
+      "C3": 4.77,
+      "C4": 56.0
+    }
+  },
+  {
+    "kode": "A14",
+    "nama": "Cipete Utara",
+    "kecamatan": "Kebayoran Baru",
+    "kota_kabupaten": "Jakarta Selatan",
+    "jumlah_pengungsi": 18,
+    "jumlah_posko": 1,
+    "tma_maks_cm": 80,
+    "rw_terdampak": 1,
+    "total_rw": 11,
+    "jarak_km": 21.62,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 15 s.d 80 cm | KK 305",
+    "nilai": {
+      "C1": 4.0,
+      "C2": 35.6,
+      "C3": 10.42,
+      "C4": 46.0
+    }
+  },
+  {
+    "kode": "A15",
+    "nama": "Pejaten Timur",
+    "kecamatan": "Pasar Minggu",
+    "kota_kabupaten": "Jakarta Selatan",
+    "jumlah_pengungsi": 260,
+    "jumlah_posko": 1,
+    "tma_maks_cm": 350,
+    "rw_terdampak": 3,
+    "total_rw": 11,
+    "jarak_km": 18.86,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 20 s.d 350 cm | KK 70",
+    "nilai": {
+      "C1": 62.0,
+      "C2": 70.9,
+      "C3": 0.72,
+      "C4": 40.0
+    }
+  },
+  {
+    "kode": "A16",
+    "nama": "Rawa Terate",
+    "kecamatan": "Cakung",
+    "kota_kabupaten": "Jakarta Timur",
+    "jumlah_pengungsi": 63,
+    "jumlah_posko": 4,
+    "tma_maks_cm": 120,
+    "rw_terdampak": 2,
+    "total_rw": 6,
+    "jarak_km": 27.93,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 20 s.d 120 cm | KK 306",
+    "nilai": {
+      "C1": 15.0,
+      "C2": 61.3,
+      "C3": 11.9,
+      "C4": 60.0
+    }
+  },
+  {
+    "kode": "A17",
+    "nama": "Bidara Cina",
+    "kecamatan": "Jatinegara",
+    "kota_kabupaten": "Jakarta Timur",
+    "jumlah_pengungsi": 417,
+    "jumlah_posko": 7,
+    "tma_maks_cm": 210,
+    "rw_terdampak": 3,
+    "total_rw": 16,
+    "jarak_km": 18.1,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 20 s.d 210 cm | KK 158",
+    "nilai": {
+      "C1": 103.0,
+      "C2": 67.5,
+      "C3": 3.15,
+      "C4": 39.0
+    }
+  },
+  {
+    "kode": "A18",
+    "nama": "Kampung Melayu",
+    "kecamatan": "Jatinegara",
+    "kota_kabupaten": "Jakarta Timur",
+    "jumlah_pengungsi": 1137,
+    "jumlah_posko": 6,
+    "tma_maks_cm": 225,
+    "rw_terdampak": 4,
+    "total_rw": 9,
+    "jarak_km": 20.55,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 10 s.d 225 cm | KK 336",
+    "nilai": {
+      "C1": 293.0,
+      "C2": 77.8,
+      "C3": 0.99,
+      "C4": 44.0
+    }
+  },
+  {
+    "kode": "A19",
+    "nama": "Cawang",
+    "kecamatan": "Kramatjati",
+    "kota_kabupaten": "Jakarta Timur",
+    "jumlah_pengungsi": 210,
+    "jumlah_posko": 4,
+    "tma_maks_cm": 350,
+    "rw_terdampak": 3,
+    "total_rw": 12,
+    "jarak_km": 15.51,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 10 s.d 350 cm | KK 280",
+    "nilai": {
+      "C1": 51.0,
+      "C2": 70.0,
+      "C3": 3.57,
+      "C4": 33.0
+    }
+  },
+  {
+    "kode": "A20",
+    "nama": "Cililitan",
+    "kecamatan": "Kramatjati",
+    "kota_kabupaten": "Jakarta Timur",
+    "jumlah_pengungsi": 97,
+    "jumlah_posko": 2,
+    "tma_maks_cm": 230,
+    "rw_terdampak": 2,
+    "total_rw": 16,
+    "jarak_km": 13.23,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 20 s.d 230 cm | KK 95",
+    "nilai": {
+      "C1": 24.0,
+      "C2": 65.0,
+      "C3": 3.87,
+      "C4": 28.0
+    }
+  },
+  {
+    "kode": "A21",
+    "nama": "Cipinang Melayu",
+    "kecamatan": "Makasar",
+    "kota_kabupaten": "Jakarta Timur",
+    "jumlah_pengungsi": 69,
+    "jumlah_posko": 1,
+    "tma_maks_cm": 100,
+    "rw_terdampak": 4,
+    "total_rw": 13,
+    "jarak_km": 17.15,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 20 s.d 100 cm | KK 18",
+    "nilai": {
+      "C1": 17.0,
+      "C2": 52.3,
+      "C3": 2.72,
+      "C4": 37.0
+    }
+  },
+  {
+    "kode": "A22",
+    "nama": "Halim Perdana Kusuma",
+    "kecamatan": "Makasar",
+    "kota_kabupaten": "Jakarta Timur",
+    "jumlah_pengungsi": 209,
+    "jumlah_posko": 2,
+    "tma_maks_cm": 85,
+    "rw_terdampak": 3,
+    "total_rw": 16,
+    "jarak_km": 22.31,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 20 s.d 85 cm | KK 52",
+    "nilai": {
+      "C1": 44.0,
+      "C2": 41.5,
+      "C3": 1.79,
+      "C4": 48.0
+    }
+  },
+  {
+    "kode": "A23",
+    "nama": "Cilincing",
+    "kecamatan": "Cilincing",
+    "kota_kabupaten": "Jakarta Utara",
+    "jumlah_pengungsi": 230,
+    "jumlah_posko": 1,
+    "tma_maks_cm": 30,
+    "rw_terdampak": 1,
+    "total_rw": 11,
+    "jarak_km": 38.01,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 15 s.d 30 cm | KK 86",
+    "nilai": {
+      "C1": 58.0,
+      "C2": 15.6,
+      "C3": 0.82,
+      "C4": 81.0
+    }
+  },
+  {
+    "kode": "A24",
+    "nama": "Kalibaru",
+    "kecamatan": "Cilincing",
+    "kota_kabupaten": "Jakarta Utara",
+    "jumlah_pengungsi": 68,
+    "jumlah_posko": 1,
+    "tma_maks_cm": 30,
+    "rw_terdampak": 1,
+    "total_rw": 14,
+    "jarak_km": 36.0,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 30 cm | KK 50",
+    "nilai": {
+      "C1": 17.0,
+      "C2": 14.9,
+      "C3": 2.76,
+      "C4": 77.0
+    }
+  },
+  {
+    "kode": "A25",
+    "nama": "Marunda",
+    "kecamatan": "Cilincing",
+    "kota_kabupaten": "Jakarta Utara",
+    "jumlah_pengungsi": 350,
+    "jumlah_posko": 2,
+    "tma_maks_cm": 60,
+    "rw_terdampak": 4,
+    "total_rw": 12,
+    "jarak_km": 40.35,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 10 s.d 60 cm | KK 112",
+    "nilai": {
+      "C1": 85.0,
+      "C2": 37.3,
+      "C3": 1.07,
+      "C4": 86.0
+    }
+  },
+  {
+    "kode": "A26",
+    "nama": "Semper Barat",
+    "kecamatan": "Cilincing",
+    "kota_kabupaten": "Jakarta Utara",
+    "jumlah_pengungsi": 625,
+    "jumlah_posko": 1,
+    "tma_maks_cm": 60,
+    "rw_terdampak": 2,
+    "total_rw": 17,
+    "jarak_km": 34.66,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 30 s.d 60 cm | KK 207",
+    "nilai": {
+      "C1": 153.0,
+      "C2": 28.7,
+      "C3": 0.3,
+      "C4": 74.0
+    }
+  },
+  {
+    "kode": "A27",
+    "nama": "Semper Timur",
+    "kecamatan": "Cilincing",
+    "kota_kabupaten": "Jakarta Utara",
+    "jumlah_pengungsi": 337,
+    "jumlah_posko": 9,
+    "tma_maks_cm": 30,
+    "rw_terdampak": 4,
+    "total_rw": 11,
+    "jarak_km": 36.69,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 30 cm | KK 163",
+    "nilai": {
+      "C1": 81.0,
+      "C2": 26.5,
+      "C3": 5.01,
+      "C4": 79.0
+    }
+  },
+  {
+    "kode": "A28",
+    "nama": "Sukapura",
+    "kecamatan": "Cilincing",
+    "kota_kabupaten": "Jakarta Utara",
+    "jumlah_pengungsi": 91,
+    "jumlah_posko": 1,
+    "tma_maks_cm": 50,
+    "rw_terdampak": 1,
+    "total_rw": 12,
+    "jarak_km": 31.78,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 30 s.d 50 cm | KK 25",
+    "nilai": {
+      "C1": 21.0,
+      "C2": 23.3,
+      "C3": 2.06,
+      "C4": 68.0
+    }
+  },
+  {
+    "kode": "A29",
+    "nama": "Lagoa",
+    "kecamatan": "Koja",
+    "kota_kabupaten": "Jakarta Utara",
+    "jumlah_pengungsi": 25,
+    "jumlah_posko": 2,
+    "tma_maks_cm": 15,
+    "rw_terdampak": 2,
+    "total_rw": 18,
+    "jarak_km": 33.59,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 10 s.d 15 cm | KK 12",
+    "nilai": {
+      "C1": 6.0,
+      "C2": 10.4,
+      "C3": 15.0,
+      "C4": 72.0
+    }
+  },
+  {
+    "kode": "A30",
+    "nama": "Kamal Muara",
+    "kecamatan": "Penjaringan",
+    "kota_kabupaten": "Jakarta Utara",
+    "jumlah_pengungsi": 211,
+    "jumlah_posko": 4,
+    "tma_maks_cm": 50,
+    "rw_terdampak": 2,
+    "total_rw": 7,
+    "jarak_km": 43.19,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 30 s.d 50 cm | KK 67",
+    "nilai": {
+      "C1": 53.0,
+      "C2": 31.4,
+      "C3": 3.55,
+      "C4": 93.0
+    }
+  },
+  {
+    "kode": "A31",
+    "nama": "Kapuk Muara",
+    "kecamatan": "Penjaringan",
+    "kota_kabupaten": "Jakarta Utara",
+    "jumlah_pengungsi": 97,
+    "jumlah_posko": 1,
+    "tma_maks_cm": 85,
+    "rw_terdampak": 3,
+    "total_rw": 13,
+    "jarak_km": 37.99,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 10 s.d 85 cm | KK 25",
+    "nilai": {
+      "C1": 25.0,
+      "C2": 43.2,
+      "C3": 1.93,
+      "C4": 81.0
+    }
+  },
+  {
+    "kode": "A32",
+    "nama": "Kebon Bawang",
+    "kecamatan": "Tanjung Priok",
+    "kota_kabupaten": "Jakarta Utara",
+    "jumlah_pengungsi": 257,
+    "jumlah_posko": 5,
+    "tma_maks_cm": 60,
+    "rw_terdampak": 3,
+    "total_rw": 16,
+    "jarak_km": 31.78,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 50 s.d 60 cm | KK 66",
+    "nilai": {
+      "C1": 62.0,
+      "C2": 31.5,
+      "C3": 3.65,
+      "C4": 68.0
+    }
+  },
+  {
+    "kode": "A33",
+    "nama": "Papanggo",
+    "kecamatan": "Tanjung Priok",
+    "kota_kabupaten": "Jakarta Utara",
+    "jumlah_pengungsi": 67,
+    "jumlah_posko": 3,
+    "tma_maks_cm": 30,
+    "rw_terdampak": 5,
+    "total_rw": 13,
+    "jarak_km": 32.23,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 30 cm | KK 185",
+    "nilai": {
+      "C1": 16.0,
+      "C2": 27.4,
+      "C3": 8.4,
+      "C4": 69.0
+    }
+  },
+  {
+    "kode": "A34",
+    "nama": "Warakas",
+    "kecamatan": "Tanjung Priok",
+    "kota_kabupaten": "Jakarta Utara",
+    "jumlah_pengungsi": 175,
+    "jumlah_posko": 3,
+    "tma_maks_cm": 35,
+    "rw_terdampak": 3,
+    "total_rw": 14,
+    "jarak_km": 32.47,
+    "catatan": "Periode Januari 2026 (BPBD DKI Jakarta) | TMA 35 cm | KK 81",
+    "nilai": {
+      "C1": 42.0,
+      "C2": 22.6,
+      "C3": 3.21,
+      "C4": 70.0
+    }
+  }
+]
